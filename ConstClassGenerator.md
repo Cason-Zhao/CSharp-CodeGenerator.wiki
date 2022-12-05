@@ -1,6 +1,11 @@
 # 常量类代码生成器
 > 旨在生成形如下方的代码
-```csharp
+
+> 代码
+```csharp 【代码】
+/// <summary>
+/// 显示人员信息级别控制
+/// </summary>
 public class XXXTypeConst
 {
     /// <summary>
