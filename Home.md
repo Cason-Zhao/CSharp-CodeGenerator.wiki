@@ -1,5 +1,6 @@
 # Welcome to the CSharp-CodeGenerator wiki!
-> 本仓库旨在生产各种各样的代码生成器。
+> 本仓库旨在生产各种各样的代码生成器。  
+> [官网API](https://learn.microsoft.com/zh-cn/visualstudio/extensibility/open-folder?view=vs-2022)
 
 ## 一、分组
 分为Winform、Vsix、
